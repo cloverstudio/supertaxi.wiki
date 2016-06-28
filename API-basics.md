@@ -30,3 +30,11 @@ This is what /signup API returns when email is already existed. Every API respon
         code: 6000006, 
         time: 1467124038393 
     }
+
+## Secret
+/signup and /signin API requires to send secret to protect backend server. Secret is generated in following way.
+
+1. Call /test API and get timestamp from server
+2. Cut last 5 numbers from timestamp. ex) 1467124038393 -> 14671240
+3. Add salt to prefix of 5 numbers.
+4. Make sha1 of step3. 
