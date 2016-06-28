@@ -3,7 +3,7 @@
 ### Success Response 
 *HTTP status code is 500*
 
-This is what /signin API returns. Every API response which is processed successfully returns code : 1
+This is what /signin API returns. Every API response which is processed successfully returns code 1.
 
 
 	{
