@@ -3,7 +3,7 @@
 ### Success Response 
 *HTTP status code is 500*
 
-This is what /signin API returns. 
+This is what /signin API returns. Every API response which is processed successfully returns code : 1
 
 
 	{
@@ -23,6 +23,8 @@ This is what /signin API returns.
 
 ### Handled Error Response
 *HTTP status code is 500*
+
+This is what /signup API returns when email is already existed. Every API response which is failed to process returns code which is 6******
 
     {
         code: 6000006, 
