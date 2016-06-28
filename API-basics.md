@@ -1,6 +1,8 @@
 ## General
 
-### Success Response
+### Success Response 
+*HTTP status code is 500*
+This is what /signin API returns. 
 
 
 	{
@@ -19,7 +21,7 @@
 	}
 
 ### Handled Error Response
-
+*HTTP status code is 500*
     {
         code: 6000006, 
         time: 1467124038393 
