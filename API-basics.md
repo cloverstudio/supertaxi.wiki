@@ -41,9 +41,9 @@ This is what /signup API returns when email is already existed. Every API respon
 
 Here is how do it in Javascript
 
-                var time = res.body.time;
-                
-                // generate secret
-                var tenSec = Math.floor(time / 1000 / 10);
-                var key =  global.hashsalt + tenSec;
-                var secret = sha1(key);
+    var time = res.body.time;
+
+    // generate secret
+    var tenSec = Math.floor(time / 1000 / 10);
+    var key =  global.hashsalt + tenSec;
+    var secret = sha1(key);
