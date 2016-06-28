@@ -38,3 +38,12 @@ This is what /signup API returns when email is already existed. Every API respon
 2. Cut last 5 numbers from timestamp. ex) 1467124038393 -> 14671240
 3. Add salt to prefix of 5 numbers.
 4. Make sha1 of step3. 
+
+Here is how do it in Javascript
+
+                var time = res.body.time;
+                
+                // generate secret
+                var tenSec = Math.floor(time / 1000 / 10);
+                var key =  global.hashsalt + tenSec;
+                var secret = sha1(key);
